@@ -56,4 +56,6 @@ Map SQL statement results into typed C++ model objects.
 
 ---
 
-## 📊 Class Diagrams
+## 📊 Class Diagram
+![Class Diagram](https://raw.githubusercontent.com/Shin-Aska/DosboxStagingReplacerForGOGGalaxy/refs/heads/main/docs/Diagram.drawio.png)
+For an editable version, you can download the .drawio Diagram [here](https://github.com/Shin-Aska/DosboxStagingReplacerForGOGGalaxy/blob/main/docs/Diagram.drawio)
