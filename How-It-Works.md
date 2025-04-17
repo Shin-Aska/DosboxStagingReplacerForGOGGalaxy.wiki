@@ -70,7 +70,7 @@ For an editable version, you can download the .drawio Diagram [here](https://git
 
 ## Gog Galaxy database structure
 
-Gog Galaxy stores its settings and information in an SQLite database. This is stored on `C:\ProgramData\GOG.com\Galaxy\storage` folder as galaxy-2-0.db.
+Gog Galaxy stores its settings and information in an SQLite database. This is stored on `C:\ProgramData\GOG.com\Galaxy\storage` folder as `galaxy-2-0.db`.
 
 The following tables are what this project considers important for its purpose:
 - **`User`** - The ID for GOG User. This is inferred to be created when the user has logged in
