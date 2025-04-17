@@ -131,6 +131,8 @@ DosboxStagingReplacer --replace-dosbox --release-key gog_2070676386 --dosbox-ver
 
 3. There you have it, the application will replace the necessary files and make the necessary modifications in the Gog galaxy database to replace the game from launching normally in Dosbox to Dosbox-Staging
 
+4. You may need to restart Gog Galaxy to see the changes
+
   ## 🧪 Tips
 
   - You can combine filters with list operations for more precise results.
