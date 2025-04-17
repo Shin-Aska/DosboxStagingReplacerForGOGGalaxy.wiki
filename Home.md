@@ -15,7 +15,7 @@ This tool automates:
 - **[How it works](./How-It-Works)**  
   High-level architecture overview, class diagrams, and flow breakdown
 
-- **[How to contribute](./Development-Contribution)**  
+- **[How to contribute](./Contributing-to-Development)**  
   Branch policy and coding standards
 
 - **[How to Use](./How-To-Use)**  
