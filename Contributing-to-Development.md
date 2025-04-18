@@ -56,15 +56,12 @@ Whether you're fixing a bug, implementing a new feature, or improving documentat
 
 - **Feature Additions**
   - Support alternate DOSBox versions (`--dosbox-version-manual`)
-  - Enhanced filtering via `--search` or `--filter`
-  - Database schema exports
 - **Code Improvements**
   - Refactor loops to use const refs
   - Enforce consistent naming (`operationsCount`, `SqlLiteService`)
   - Improve exception handling on filesystem or DB edge cases
 - **File & Config Tools**
   - Expand `ScriptEditService` to handle edge cases in `.conf` parsing
-  - Add GUI config preview support (optional)
 - **Documentation**
   - Expand code documentation (Doxygen-friendly)
   - Help maintain class diagrams or flow charts
