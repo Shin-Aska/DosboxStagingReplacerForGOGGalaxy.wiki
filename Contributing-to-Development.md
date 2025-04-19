@@ -103,4 +103,4 @@ Whether you're fixing a bug, implementing a new feature, or improving documentat
 
 ## 💬 Questions?
 
-Open a [discussion](https://github.com/Shin-Aska/DosboxStagingReplacerForGOGGalaxy/discussions) or ping directly via a PR comment. We're happy to assist.
+Open a [discussion](https://github.com/Shin-Aska/DosboxStagingReplacerForGOGGalaxy/discussions) or ping directly via a PR comment.
