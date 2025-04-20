@@ -81,14 +81,6 @@ Assuming the output would be something like this
 ]
 ```
 
-
-
-  ### 🔁 Replace DOSBox Automatically
-
-  ```bash
-  DosboxStagingReplacer --replace-dosbox --release-key gog_2070676386
-  ```
-
   ### 🔁 Replace with Specific Installed DOSBox
 
   ```bash
