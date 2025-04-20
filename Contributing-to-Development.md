@@ -65,6 +65,10 @@ Whether you're fixing a bug, implementing a new feature, or improving documentat
 - **Documentation**
   - Expand code documentation (Doxygen-friendly)
   - Help maintain class diagrams or flow charts
+- **Security**
+  - Due to the nature of bundling third-party libraries via amalgamation, manually update these libraries to their latest versions 
+- **Test case**
+  - Help in creating test cases
 
 ------
 
