@@ -35,8 +35,11 @@ Whether you're fixing a bug, implementing a new feature, or improving documentat
     ```bash
     cmake --build . --config Debug
     ```
-
-3. **Run tests (if applicable)** or verify with CLI:
+6. **Run test**
+   ```bash
+   ctest
+   ```
+7. **Run the application**
    ```bash
    DosboxStagingReplacer.exe --help
    ```
