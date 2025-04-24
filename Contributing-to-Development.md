@@ -71,7 +71,7 @@ Whether you're fixing a bug, implementing a new feature, or improving documentat
 - **Security**
   - Due to the nature of bundling third-party libraries via amalgamation, manually update these libraries to their latest versions 
 - **Test case**
-  - Help in creating test cases
+  - Help in creating new and maintaining existing test cases
 
 ------
 
@@ -98,6 +98,23 @@ Whether you're fixing a bug, implementing a new feature, or improving documentat
    ```
 
 3. Push and open a pull request to `main`.
+
+------
+
+## 🧪 Unit Testing
+
+### To add a new test:
+
+1. Create a new `*.cpp` file in the `tests/` directory containing your test code.
+2. Re-run `cmake ..` in your build directory to configure the new test.
+3. Re-run `cmake --build` in your build directory to recompile all test cases (including your newly created one)
+
+### To update an existing test:
+
+1. Modify the existing test `.cpp` file under the `tests/` directory.
+2. Rebuild the tests by running `cmake ..`
+3. Run the updated tests again using `cmake --build`
+
 
 ------
 
