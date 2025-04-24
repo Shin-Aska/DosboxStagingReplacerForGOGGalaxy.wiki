@@ -101,7 +101,7 @@ Whether you're fixing a bug, implementing a new feature, or improving documentat
 
 ------
 
-## 🧪 Unit Testing
+## 🔍 Unit Testing
 
 ### To add a new test:
 
