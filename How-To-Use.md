@@ -1,9 +1,9 @@
 
-  # 🚀 How to Use
+  # How to Use
 
 ---
 
-  ## 📥 Download and Setup
+  ## Download and Setup
 
   1. **Download the Latest Release:**
      - Visit the [Releases](https://github.com/Shin-Aska/DosboxStagingReplacerForGOGGalaxy/releases) page.
@@ -25,7 +25,7 @@
 
 ------
 
-  ## 🛠️ Command-Line Arguments
+  ## Command-Line Arguments
 
 | Option | Long Form                   | Description                                                                                                                                                                                          |
 | :----- | :-------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -54,15 +54,15 @@
 
 ------
 
-  ## 📌 Usage Examples
+  ## Usage Examples
 
-  ### 🔍 List Games
+  ### List Games
 
   ```bash
   DosboxStagingReplacer --list-games
   ```
 
-  ### 🔎 Filtered List of DOS-only Games
+  ### Filtered List of DOS-only Games
 
   ```bash
   DosboxStagingReplacer --list-games --dos-only --search "keen"
@@ -84,26 +84,26 @@ Assuming the output would be something like this
 ]
 ```
 
-  ### 🔁 Replace with Specific Installed DOSBox
+  ### Replace with Specific Installed DOSBox
 
   ```bash
   DosboxStagingReplacer --replace-dosbox --release-key gog_2070676386 --dosbox-version "dosbox-staging"
   ```
 
-  ### 🔁 Replace with Manual DOSBox Path
+  ### Replace with Manual DOSBox Path
 
   ```bash
   DosboxStagingReplacer --replace-dosbox --release-key gog_2070676386 --dosbox-version-manual "C:\tools\dosbox-staging\dosbox.exe"
   ```
 
-  ### 💾 Backup and Restore
+  ### Backup and Restore
 
   ```bash
   DosboxStagingReplacer --backup
   DosboxStagingReplacer --restore
   ```
 
-  ### 📄 Export Output to File
+  ### Export Output to File
 
   ```bash
   DosboxStagingReplacer --list-games --format .json > gog_games.json
@@ -111,7 +111,7 @@ Assuming the output would be something like this
 
 ------
 
-## 📌 Sample Flow
+## Sample Flow
 
 This is a sample flow how to use this application to modify an already installed game. This also assumes you have already have done the Download and Setup page.
 
@@ -128,7 +128,7 @@ DosboxStagingReplacer --replace-dosbox --release-key gog_2070676386 --dosbox-ver
 
 4. You may need to restart Gog Galaxy to see the changes (Usually you do not, see my [mastodon post](https://mastodon.social/@richardorilla/114363121816007101) on how it works).
 
-  ## 🧪 Tips
+  ## Tips
 
   - You can combine filters with list operations for more precise results.
   - If using `--all-users`, ensure your account has access to all GOG Galaxy profiles.
