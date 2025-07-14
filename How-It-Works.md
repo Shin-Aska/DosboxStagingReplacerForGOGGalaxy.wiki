@@ -6,7 +6,7 @@ Here are a list of terms that must be acquainted to a developer when contributin
 
 1. PlayTask - The term used internally on Gog Galaxy for Custom Executable and Arguments
 
-## 📂 Project Structure
+## Project Structure
 
 The codebase is organized into the following main components:
 
@@ -20,7 +20,7 @@ The codebase is organized into the following main components:
 
 ---
 
-## 📦 Core Components
+## Core Components
 
 ### `GogGalaxyService`
 Handles reading from and writing to the GOG Galaxy SQLite database.
@@ -40,7 +40,7 @@ Creates `.bak` backups of important files and supports restoration.
 
 ---
 
-## 🧰 Helpers
+## Helpers
 
 - **`DirectoryScanner`** – Lists and filters files in directories
 - **`InstallationFinder`** – Locates GOG Galaxy and DOSBox installations
@@ -49,7 +49,7 @@ Creates `.bak` backups of important files and supports restoration.
 
 ---
 
-## 🧠 SQL Abstraction Layer
+## SQL Abstraction Layer
 
 ### `SqlService` (abstract base)
 Defines a generic database interface, connection management, and query execution.
@@ -62,7 +62,7 @@ Map SQL statement results into typed C++ model objects.
 
 ---
 
-## 📊 Class Diagram
+## Class Diagram
 ![Class Diagram](https://raw.githubusercontent.com/Shin-Aska/DosboxStagingReplacerForGOGGalaxy/refs/heads/main/docs/Diagram.drawio.png)
 For an editable version, you can download the .drawio Diagram [here](https://github.com/Shin-Aska/DosboxStagingReplacerForGOGGalaxy/blob/main/docs/Diagram.drawio)
 
@@ -99,7 +99,7 @@ When you run the tool with `--replace`, it performs the following operations:
 6. **Save and Exit**
    - Finalizes all changes
 
-### 📝 File Modification Process
+### File Modification Process
 
  The tool edits the configuration files typically located at `<game_install_dir>/dosbox*.conf`
 
@@ -117,7 +117,7 @@ When you run the tool with `--replace`, it performs the following operations:
 
  The logic is centralized in `ScriptEditService`.
 
-## 🛠 Cross-Platform Considerations
+## Cross-Platform Considerations
 
 - **Primary target:** Windows (GOG Galaxy)
 - **Development tested on:** Linux (for analysis, file editing)
