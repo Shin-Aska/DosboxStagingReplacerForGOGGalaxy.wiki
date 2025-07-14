@@ -1,4 +1,4 @@
-# 🤝 Contributing to Development
+# Contributing to Development
 
 Welcome to the development and contribution guide for **Dosbox Staging Replacer for GOG Galaxy**.
 
@@ -6,7 +6,7 @@ Whether you're fixing a bug, implementing a new feature, or improving documentat
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 1. **Fork the repository** and clone your fork:
    ```bash
@@ -53,9 +53,9 @@ Whether you're fixing a bug, implementing a new feature, or improving documentat
 
 ------
 
-## ✅ Contribution Guidelines
+## Contribution Guidelines
 
-### 🪛 Areas You Can Help With
+### Areas You Can Help With
 
 - **Feature Additions**
   - Support alternate DOSBox versions (`--dosbox-version-manual`)
@@ -75,7 +75,7 @@ Whether you're fixing a bug, implementing a new feature, or improving documentat
 
 ------
 
-## 🧪 Development Notes
+## Development Notes
 
 - Most result models like `PlayTaskInformation` implement a `fillFromStatement()` method for populating from SQLite.
 - Service classes (e.g., `GogGalaxyService`, `FileBackupService`) are designed to be testable and loosely coupled.
@@ -83,7 +83,7 @@ Whether you're fixing a bug, implementing a new feature, or improving documentat
 
 ------
 
-## 🧵 Submitting a Pull Request
+## Submitting a Pull Request
 
 1. Create a feature branch:
 
@@ -101,7 +101,7 @@ Whether you're fixing a bug, implementing a new feature, or improving documentat
 
 ------
 
-## 🔍 Unit Testing
+## Unit Testing
 
 ### To add a new test:
 
@@ -120,13 +120,13 @@ Whether you're fixing a bug, implementing a new feature, or improving documentat
 
 ------
 
-## 🧠 Tips
+## Tips
 
 - Stick to camelCase for variables and PascalCase for class names.
 - Keep classes that require factories in `interfaces/`, utility classes in `helpers/` and logic in `services/`.
 
 ------
 
-## 💬 Questions?
+## Questions?
 
 Open a [discussion](https://github.com/Shin-Aska/DosboxStagingReplacerForGOGGalaxy/discussions) or ping directly via a PR comment.
